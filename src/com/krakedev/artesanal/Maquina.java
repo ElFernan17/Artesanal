@@ -69,13 +69,13 @@ public class Maquina {
 
 	public void llenarMaquina() {
 
-		this.cantidadActual = capacidadMaxima - 200;
+		this.cantidadActual = capacidadMaxima - 100;
 
 	}
 
 	public boolean recargarCerveza(double cantidad) {
 
-		double limitePermitido = capacidadMaxima - 200;
+		double limitePermitido = capacidadMaxima - 100;
 
 		if (cantidadActual + cantidad <= limitePermitido) {
 
